@@ -1,0 +1,93 @@
+ .card {
+   height: 100vh;
+   width: 100vw;
+   background-image: url('image/beautiful-cloudscape.jpg');
+   backdrop-filter: blur(12px);
+   border-radius: 0;
+   padding: 40px 20px;
+   color: white;
+   box-shadow: none;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+ }
+
+ .searchContainer {
+   margin-bottom: 20px;
+   display: flex;
+   justify-content: center;
+   gap: 8px;
+   width: 100%;
+   max-width: 400px;
+ }
+
+ input {
+   flex: 1;
+   padding: 1rem;
+   font-size: 1rem;
+   border-radius: 6px;
+   border: 1px solid black;
+   outline: none;
+ }
+
+ .searchButton {
+   padding: 8px 16px;
+   background-color: rgba(33, 150, 243, 0.85);
+   border: none;
+   color: white;
+   border-radius: 6px;
+   cursor: pointer;
+   font-weight: bold;
+   transition: background-color 0.3s ease;
+ }
+
+ .searchButton:hover {
+   background-color: rgba(25, 118, 210, 0.9);
+ }
+
+ .cityList {
+   display: flex;
+   gap: 1rem;
+
+ }
+
+ ul {
+   list-style-type: none;
+ }
+
+ .icon {
+   width: 150px;
+   height: 150px;
+   margin-bottom: 24px;
+ }
+
+ .temp {
+   font-size: 3rem;
+   font-weight: bold;
+   margin-bottom: 12px;
+ }
+
+ .desc {
+   font-size: 1.8rem;
+   font-style: italic;
+ }
+
+ .addCity {
+   background-color: rgba(25, 118, 210, 0.9);
+   display: flex;
+   gap: 1rem;
+   flex-direction: row;
+ }
+
+ .addCity:hover {
+   background-color: rgba(33, 150, 243, 0.85);
+ }
+
+ .searchForm {
+   display: flex;
+   gap: 1rem;
+ }
